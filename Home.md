@@ -1,7 +1,7 @@
 # Overview
 Welcome to the wiki! Here is where I will put all of my work for NET-150
 
-This will also serve as a culmination of the useful information from all of the labs
+This page will also serve as a culmination of the useful information from all of the labs
 # Commands
 ## Ping
 - Used to check the network connectivity of a device
